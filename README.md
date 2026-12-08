@@ -40,14 +40,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Fawaz's GitHub stats](https://github-readme-stats.vercel.app/api?username=fawaz-22&show_icons=true&theme=tokyonight&hide_border=true)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=fawaz-22&theme=tokyonight&hide_border=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fawaz-22&layout=compact&theme=tokyonight)
-
----
-
 ## 💬 Quote That Drives Me
 
 > *"Success doesn't come from what you do occasionally. It comes from what you do consistently."* 🌟
